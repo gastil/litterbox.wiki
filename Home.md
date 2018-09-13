@@ -13,7 +13,9 @@ And here I will make a [link](im.lternet.edu) to the old IMC drupal site.  Somet
 And here is an image:
 ![MCR logo](https://github.com/account)
 
-And I will quote something. Margaret called Asilomar and asked if they have electric car charging. No, they dont. Her response? > Oh how unfortunate. 
+And I will quote something. Margaret called Asilomar and asked if they have electric car charging. No, they dont. Her response? 
+
+> Oh how unfortunate. 
 Huh. Not sure that quoted.
 > Try this
 
