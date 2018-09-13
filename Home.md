@@ -1,0 +1,33 @@
+Welcome to the litterbox wiki!
+
+This is my first experiment with the wiki in github. Let's write some stuff...
+
+# This is an h1 type title
+This is some text below the title. Let's see if it wraps like a paragraph. Let's see if it wraps like a paragraph. Let's see if it wraps like a paragraph. Let's see if it wraps like a paragraph. Let's see if it wraps like a paragraph. Let's see if it wraps like a paragraph. Let's see if it wraps like a paragraph. Let's see if it wraps like a paragraph. Let's see if it wraps like a paragraph. Let's see if it wraps like a paragraph. Let's see if it wraps like a paragraph.
+
+## This is an h2 title
+More text here. More text here. More text here. More text here. More text here. More text here. More text here. More text here. More text here. More text here. More text here. More text here. More text here. More text here. More text here. More text here. 
+
+And here I will make a [link](im.lternet.edu) to the old IMC drupal site.  Something **bold**. 
+
+And here is an image:
+![MCR logo](https://github.com/account)
+
+And I will quote something. Margaret called Asilomar and asked if they have electric car charging. No, they dont. Her response? > Oh how unfortunate. 
+Huh. Not sure that quoted.
+> Try this
+
+Below is a horizontal rule.
+***
+
+An ordered list:
+1. cats
+1. dogs
+1. birds
+
+A bulleted list
+* chocolate
+* vanilla
+* strawberry
+
+some _italics_ for a species binomial, _Geissorhiza aspera_. 
