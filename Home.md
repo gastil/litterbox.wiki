@@ -38,3 +38,6 @@ A bulleted list
 * strawberry
 
 some _italics_ for a species binomial, _Geissorhiza aspera_. 
+
+How to set up relationships between pages?
+Here is another page: [and-yet-another-dumb-page](https://github.com/gastil/litterbox/wiki/and-yet-another-dumb-page)
