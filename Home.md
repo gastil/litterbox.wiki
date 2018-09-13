@@ -19,6 +19,9 @@ And I will quote something. Margaret called Asilomar and asked if they have elec
 Huh. Not sure that quoted.
 > Try this
 
+COrrection: Margaret called her hotel. don't know about Asilomar and electric cars.
+
+
 Below is a horizontal rule.
 ***
 
