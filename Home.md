@@ -11,7 +11,9 @@ More text here. More text here. More text here. More text here. More text here. 
 And here I will make a [link](im.lternet.edu) to the old IMC drupal site.  Something **bold**. 
 
 And here is an image:
-![MCR logo](https://github.com/account)
+![MCR logo](https://avatars2.githubusercontent.com/u/27709206?s=400&u=3b04e659347c367451657782e8b8dd35a26f8bc7&v=4)
+And another image:
+![LTER logo](https://avatars2.githubusercontent.com/u/5386476?s=200&v=4)
 
 And I will quote something. Margaret called Asilomar and asked if they have electric car charging. No, they dont. Her response? 
 
